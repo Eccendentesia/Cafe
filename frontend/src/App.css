@@ -1,0 +1,170 @@
+/* ==========================================
+   Design System — Maison Ora
+========================================== */
+
+:root {
+  /* Radius */
+  --radius: 0.25rem;
+  --radius-sm: calc(var(--radius));
+  --radius-md: calc(var(--radius) + 2px);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 8px);
+
+  /* Brand Colors */
+  --cream: oklch(0.955 0.012 85);
+  --cream-soft: oklch(0.982 0.006 85);
+  --beige: oklch(0.895 0.024 70);
+  --espresso: oklch(0.185 0.012 40);
+  --walnut: oklch(0.42 0.055 45);
+  --sage: oklch(0.55 0.028 130);
+  --charcoal: oklch(0.245 0.006 50);
+  --copper: oklch(0.62 0.11 45);
+  --brass: oklch(0.68 0.065 80);
+  --paper-line: oklch(0.885 0.02 70);
+
+  /* Semantic Colors */
+  --background: var(--cream);
+  --foreground: var(--espresso);
+
+  --card: var(--cream-soft);
+  --card-foreground: var(--espresso);
+
+  --popover: var(--cream-soft);
+  --popover-foreground: var(--espresso);
+
+  --primary: var(--espresso);
+  --primary-foreground: var(--cream);
+
+  --secondary: var(--beige);
+  --secondary-foreground: var(--espresso);
+
+  --muted: var(--beige);
+  --muted-foreground: oklch(0.42 0.02 55);
+
+  --accent: var(--copper);
+  --accent-foreground: var(--cream);
+
+  --destructive: oklch(0.55 0.18 27);
+  --destructive-foreground: var(--cream);
+
+  --border: var(--paper-line);
+  --input: var(--paper-line);
+  --ring: var(--walnut);
+
+  /* Charts */
+  --chart-1: var(--copper);
+  --chart-2: var(--sage);
+  --chart-3: var(--walnut);
+  --chart-4: var(--brass);
+  --chart-5: var(--espresso);
+
+  /* Sidebar */
+  --sidebar: var(--cream);
+  --sidebar-foreground: var(--espresso);
+  --sidebar-primary: var(--espresso);
+  --sidebar-primary-foreground: var(--cream);
+  --sidebar-accent: var(--beige);
+  --sidebar-accent-foreground: var(--espresso);
+  --sidebar-border: var(--paper-line);
+  --sidebar-ring: var(--walnut);
+
+  /* Fonts */
+  --font-sans: "Inter", "Neue Haas Grotesk", system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Shadows */
+  --shadow-editorial: 0 30px 60px -30px oklch(0.185 0.012 40 / 0.35);
+  --shadow-soft: 0 20px 40px -25px oklch(0.185 0.012 40 / 0.25);
+}
+
+/* ==========================================
+   Dark Theme
+========================================== */
+
+.dark {
+  --background: var(--espresso);
+  --foreground: var(--cream);
+
+  --card: var(--charcoal);
+  --card-foreground: var(--cream);
+
+  --popover: var(--charcoal);
+  --popover-foreground: var(--cream);
+
+  --primary: var(--cream);
+  --primary-foreground: var(--espresso);
+
+  --secondary: var(--charcoal);
+  --secondary-foreground: var(--cream);
+
+  --muted: var(--charcoal);
+  --muted-foreground: oklch(0.75 0.015 70);
+
+  --accent: var(--copper);
+  --accent-foreground: var(--cream);
+
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: var(--brass);
+}
+
+/* ==========================================
+   Global Base Styles
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--cream);
+}

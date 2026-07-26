@@ -1,0 +1,254 @@
+.contact-hero {
+  padding-top: 6rem !important;
+}
+
+@media (min-width: 768px) {
+  .contact-hero {
+    padding-top: 10rem !important;
+  }
+}
+
+.contact-hero-title {
+  margin-top: 2rem;
+  font-family: var(--font-display);
+  font-size: 14vw;
+  line-height: 0.88;
+}
+
+.contact-hero-em {
+  font-style: normal;
+  color: var(--copper);
+}
+
+@media (min-width: 768px) {
+  .contact-hero-title {
+    font-size: 9vw;
+  }
+}
+
+.contact-main {
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-image-col {
+  position: sticky;
+  top: 6rem;
+}
+
+@media (min-width: 768px) {
+  .contact-image-col {
+    height: 80vh;
+  }
+}
+
+.contact-image-frame {
+  position: relative;
+  height: 60vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .contact-image-frame {
+    height: 100%;
+  }
+}
+
+.contact-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.contact-image-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    color-mix(in oklch, var(--espresso) 60%, transparent),
+    transparent
+  );
+}
+
+.contact-image-content {
+  position: absolute;
+  inset: 0;
+  color: var(--cream);
+}
+
+.contact-image-address {
+  color: var(--brass);
+}
+
+.contact-image-city {
+  margin-top: 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  line-height: 1.25;
+}
+
+@media (min-width: 768px) {
+  .contact-image-city {
+    font-size: 3rem;
+  }
+}
+
+.contact-image-metro {
+  margin-top: 1rem;
+  color: color-mix(in oklch, var(--cream) 80%, transparent);
+}
+
+.contact-details {
+  border-bottom: 1px solid var(--paper-line);
+  padding-bottom: 3rem;
+}
+
+.contact-label {
+  color: var(--walnut);
+}
+
+.contact-hours-line {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.contact-hours-value {
+  color: var(--copper);
+}
+
+.contact-reach-line {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.contact-link {
+  color: var(--foreground);
+}
+
+.contact-socials {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.contact-social-link {
+  color: var(--foreground);
+}
+
+.contact-form {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-input,
+.contact-textarea {
+  margin-top: 0.75rem;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid color-mix(in oklch, var(--espresso) 30%, transparent);
+  background-color: transparent;
+  padding: 0.75rem 0;
+  font-size: 1.125rem;
+  color: var(--foreground);
+  outline: none;
+  transition: border-color 0.3s;
+  font-family: var(--font-sans);
+}
+
+.contact-textarea {
+  resize: none;
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  border-color: var(--espresso);
+}
+
+.contact-submit-btn {
+  border: none;
+  border-radius: 999px;
+  background-color: var(--espresso);
+  padding: 1rem 2rem;
+  color: var(--cream);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  transition: all 0.3s;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.contact-submit-btn:hover {
+  background-color: var(--copper);
+}
+
+.contact-submit-arrow {
+  transition: transform 0.3s;
+}
+
+.contact-submit-btn:hover .contact-submit-arrow {
+  transform: translateX(4px);
+}
+
+.contact-map-section {
+  border-top: 1px solid var(--paper-line);
+}
+
+.contact-map-header {
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-map-frame {
+  height: 60vh;
+  width: 100%;
+  filter: grayscale(1) contrast(1.25);
+}
+
+.contact-map-iframe {
+  height: 100%;
+  width: 100%;
+  border: 0;
+}
+
+.contact-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.9s cubic-bezier(0.65, 0, 0.15, 1), transform 0.9s cubic-bezier(0.65, 0, 0.15, 1);
+}
+
+.contact-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact-split-reveal {
+  display: inline-block;
+}
+
+.contact-eyebrow {
+  color: var(--walnut);
+}
+
+.contact-eyebrow-num {
+  color: var(--foreground);
+}
+
+.contact-eyebrow-rule {
+  height: 1px;
+  width: 1.5rem;
+  background-color: var(--border);
+}
