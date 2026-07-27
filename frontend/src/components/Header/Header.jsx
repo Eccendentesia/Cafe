@@ -38,7 +38,7 @@ export const Header = () => {
       <div className="container-fluid site-header__inner px-4 px-md-5 py-4">
         {/* Logo */}
         <Link to="/" className="site-header__logo">
-          <span className="site-header__logo-name">Maison Ora</span>
+          <span className="site-header__logo-name">Brew Cafe</span>
           <span className="site-header__logo-est d-none d-md-inline">EST · 2014</span>
         </Link>
 

@@ -18,7 +18,7 @@ export const Footer = () => {
         <div className="row g-5 mb-5">
           {/* Brand blurb */}
           <div className="col-12 col-md-6">
-            <span className="site-footer__eyebrow">Maison Ora</span>
+            <span className="site-footer__eyebrow">Brew Cafe</span>
             <p className="site-footer__tagline mt-4">
               A quiet corner of the city where coffee is a ritual, not a transaction.
             </p>
@@ -47,7 +47,7 @@ export const Footer = () => {
         {/* Bottom bar */}
         <div className="site-footer__bottom d-flex flex-column flex-md-row align-items-md-center justify-content-md-between gap-3 pt-4">
           <span className="site-footer__copy">
-            © {new Date().getFullYear()} Maison Ora — All rights reserved
+            © {new Date().getFullYear()}Brew Cafe — All rights reserved
           </span>
           <div className="d-flex gap-4">
             <a href="#" className="site-footer__link">Instagram</a>

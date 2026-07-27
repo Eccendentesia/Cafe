@@ -60,7 +60,7 @@ export const Journey = () => (
               </div>
               <div className={`col-12 col-md-5 ${flip ? 'order-md-1' : ''}`}>
                 <div className="journey-chapter-meta">
-                  <span style={{ color: dark ? 'var(--brass)' : 'var(--copper)' }}>Chapter {c.n}</span>
+                  <span style={{ color: dark ? 'var(--brass)' : 'var(--copper)' }} className="px-1">Chapter {c.n}</span>
                   <span
                     className="journey-chapter-rule"
                     style={{ background: dark ? 'rgba(196,164,74,0.4)' : 'rgba(122,92,78,0.4)' }}
